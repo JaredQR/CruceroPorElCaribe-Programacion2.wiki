@@ -22,6 +22,7 @@ Por defecto, su repositorio tiene una rama llamada maestro que está considerada
 
 3. Confirmar los cambios
 En GitHub, guardan cambios se llaman commit .Cada confirmación se ha asociado un mensaje de confirmación , que es una descripción que explica por qué se hizo un cambio en particular.
+Se comprometen mensajes capturan la historia de los cambios, por lo que otros contribuyentes pueden entender lo que ha hecho y por qué.
 
 4. Abrir una solicitud de extracción 
 Cuando se abre una solicitud de extracción , que estás proponiendo los cambios y solicitando que alguien opinión y tire de su contribución y fusionarlas en su rama. 
