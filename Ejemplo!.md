@@ -30,3 +30,17 @@ Cuando GitHub inició en el 2008, todo era compartir. Una persona podía registr
 ⦁	Herramientas de revisión de código: Donde se pueden añadir anotaciones en cualquier punto de un fichero (es mejor que lo extraigamos a un nuevo fichero”), y debatir sobre determinados cambios realizados en un archivo específico.
 
 ⦁	Visor de ramas: Donde se pueden comparar los progresos realizados en las distintas ramas de nuestro repositorio.
+
+7.-Desventajas
+⦁	Rendimiento: No está dotado con funciones de acceso para personas con problemas
+de accesibilidad de cualquier tipo.
+⦁	Sensación de bala de plata: GitHub es totalmente gratuito para alojar códigos, siendo estos repositorios de visibilidad pública forzosamente. Sin embargo, su plan de precios para los repositorios privados y con colaboradores externos es más que razonable, abarcando desde 5 repositorios privados y hasta un colaborador por 7 dólares al mes, hasta 125 repositorios privados y equipos de personas ilimitados por 200 dólares al mes.
+8.-Recomendaciones 
+⦁	Existen otros servidores de repositorios como son Bitbucket, Google Code, Kiln; o incluso podemos instalar alguna herramienta parecida en nuestro propio servidor como Gitorious. Sin embargo, GitHub destaca por su comunidad .La gran mayoría de proyectos de software libre y código abierto cuentan con sus repositorios en github.com, teniendo así una centralización de código y un mayor alcance para la comunidad de desarrolladores.
+
+⦁	Si tu objetivo es obtener código abierto en github.com o programar la próxima versión de tu aplicación empresarial, tu meta es apoyarte en construir un mejor software. Si ocurre una disfuncionalidad o corrección de  software que no es tuyo, pero que está alojado en GitHub.
+Puedes clonar el repositorio ajeno para que se copie a tu cuenta, efectuar en esta copia los cambios que necesites, y finalizar emitiendo una solicitud al dueño del repositorio original. Éste podrá analizar los cambios que has realizado fácilmente, y si considera interesante tu contribución, añadir esos cambios al repositorio original en pocos clicks. Y sin que se pierda la autoría de tus mejoras. 
+9.-Conclusiones
+⦁	GibHub es una gran comunidad donde podremos instruirnos y contribuir con otros proyectos e incluso encontrar recursos gratuitos.
+⦁	GitHub es una excelente comunidad de la cual puedes formar parte y todas las lecciones aprendidas te ayudará a crecer como desarrollador e incluso colocar tus propios scripts o plugin en mercados online. Ya que tendrás conocimiento sobre la documentación, estarás al tanto sobre la importancia de la pruebas, sabrás como responder a tus clientes cuando tengan alguna consulta o problema técnico.
+⦁	GitHup  te ayudara a crecer como desarrollador y puede ser uno de los grandes pasos para tu futuro (vender tus aplicaciones en mercado online).
