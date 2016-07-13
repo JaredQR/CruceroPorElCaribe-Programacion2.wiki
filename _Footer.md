@@ -12,6 +12,9 @@ Un repositorio se utiliza generalmente para organizar un solo proyecto. Reposito
 2. Crear una Rama 
 La ramificación es la manera de trabajar en diferentes versiones de un repositorio a la vez.
 Por defecto, su repositorio tiene una rama llamada maestro que está considerada como la rama definitiva. 
+     Crear una nueva rama:
+  a) Vaya  a su nuevo repositorio .
+
 
 3. Confirmar los cambios
 En GitHub, guardan cambios se llaman commit .Cada confirmación se ha asociado un mensaje de confirmación , que es una descripción que explica por qué se hizo un cambio en particular. 
