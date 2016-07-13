@@ -14,6 +14,7 @@ La ramificación es la manera de trabajar en diferentes versiones de un reposito
 Por defecto, su repositorio tiene una rama llamada maestro que está considerada como la rama definitiva. 
      Crear una nueva rama:
   a) Vaya  a su nuevo repositorio .
+  b) Haga clic en el menú desplegable en la parte superior de la lista de archivos que dice rama: master .
 
 
 3. Confirmar los cambios
