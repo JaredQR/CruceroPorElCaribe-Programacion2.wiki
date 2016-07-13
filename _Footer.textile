@@ -13,12 +13,11 @@ Un repositorio se utiliza generalmente para organizar un solo proyecto. Reposito
 La ramificación es la manera de trabajar en diferentes versiones de un repositorio a la vez.
 Por defecto, su repositorio tiene una rama llamada maestro que está considerada como la rama definitiva. 
      Crear una nueva rama:
-  a) Vaya  a su nuevo repositorio .
-  b) Haga clic en el menú desplegable en la parte superior de la lista de archivos que dice rama: master.
-  c) Escriba un nombre de rama, readme-ediciones , en el cuadro 
-
-Escriba un nombre de rama, readme-ediciones , en el cuadro de texto nueva rama.
-d. Seleccione el azul Crear rama caja o pulsar "Enter" en su teclado.
+      a)  Vaya  a su nuevo repositorio .
+      b) Haga clic en el menú desplegable en la parte superior de la lista de archivos que dice rama: master.
+      c) Escriba un nombre de rama, readme-ediciones , en el cuadro escriba un nombre de rama, readme-ediciones , 
+         en el cuadro de texto nueva rama.
+      d) Seleccione el azul Crear rama caja o pulsar "Enter" en su teclado.
 
 
 3. Confirmar los cambios
