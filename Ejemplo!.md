@@ -5,13 +5,21 @@ GitHub es una forja  para alojar proyectos utilizando el sistema de control de v
 
  6.-Ventajas
 ⦁	Productividad
+
 ⦁	Organización
+
 ⦁	Documentación
+
 ⦁	Seguridad
+
 ⦁	Rendimiento
+
 ⦁	Comunidad : Contribuimos al mejoramiento del software de los demás
+
 ⦁	Herramientas en línea:
-⦁	Sistema de seguimiento de problemas: Es el estilo clásico de sistema de tickets en las empresas, permite a los miembros de tu equipo (o a cualquier usuario de GitHub si tu repositorio es público) abrir un ticket detallando un problema que tenga con tu software o una sugerencia que desee hacer al mismo.
+
+⦁	Sistema de seguimiento de problemas:
+ Es el estilo clásico de sistema de tickets en las empresas, permite a los miembros de tu equipo (o a cualquier usuario de GitHub si tu repositorio es público) abrir un ticket detallando un problema que tenga con tu software o una sugerencia que desee hacer al mismo.
 
 ⦁	Herramientas de revisión de código: Donde se pueden añadir anotaciones en cualquier punto de un fichero (es mejor que lo extraigamos a un nuevo fichero”), y debatir sobre determinados cambios realizados en un archivo específico.
 
